@@ -8,7 +8,7 @@ title: "Olga Eisele"
   
 # Dr. Olga Eisele
 
-#### Assistant Professor  
+#### Associate Professor (UD1)
 Email: o.eisele [at] uva.nl
 
 ---
