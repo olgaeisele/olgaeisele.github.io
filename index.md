@@ -15,7 +15,7 @@ Email: o.eisele [at] uva.nl
 
 ## Welcome
 
-I am an Assistant Professor at the [Amsterdam School of Communication Research (ASCoR)](https://ascor.uva.nl/?cb) in the Program Group [Communication, Organizations and Society](http://www.corpcomm.nl/). I currently also serve as project coordinator in the infrastructure project [Twi-XL](https://twi-xl.humanities.uva.nl/).
+I am an Associate Professor (UD1) at the [Amsterdam School of Communication Research (ASCoR)](https://ascor.uva.nl/?cb) in the Program Group [Communication, Organizations and Society](http://www.corpcomm.nl/). I currently also serve as project coordinator in the infrastructure project [Twi-XL](https://twi-xl.humanities.uva.nl/).
 
 ---
 
